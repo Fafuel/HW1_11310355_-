@@ -1,0 +1,377 @@
+body{
+    margin: 0;
+    display: block;
+    padding-top: 80px;  /* 為固定導覽列預留頂部空間 */
+    overflow-x: hidden; /* 隱藏很礙眼的X軸 */
+}
+.a {
+    top: 0; /* 頂部貼齊 */
+    left: 0;    /* 左側貼齊 */
+    width: 100%;    /* 容器全寬 */
+    z-index: 1000;  /* 最上層級 */
+    display: flex;  /* 彈性佈局 */
+    position: fixed;    /* 固定定位 */
+    padding: 10px 40px; /* 內部間距 */
+    padding-bottom: 0px;    /* 底部間距 */
+    align-items: center;    /* 垂直置中 */
+    white-space: nowrap;    /* 文字不換行 */
+    color: rgb(0, 0, 0);    
+    box-sizing: border-box; /* 盒模規格 */
+    scroll-margin-top: 90px;    /* 捲動偏移 */
+    background-color: #ffffff; 
+    justify-content: space-between; /* 左右散開 */
+    border-bottom: 3px solid #000000;/* 下方邊框 */
+}
+/* 設定跳轉高 避免跑版 */
+#AMD, #NVIDIA, #TESLA, #INTEL, #MDA, #CEO {
+    scroll-margin-top: 90px;
+}
+header a {
+    font-size: 48px;   
+    color: #000000; 
+    text-decoration: none;  /* 移除底線 */
+}
+
+header p {
+    font-size: 15px; 
+    color: #000000; 
+    margin-top: -10px;  /* 向上偏移 */
+}
+
+nav {
+    gap: 10px;  /* 間距 */
+    display: flex;  /* 彈性佈局 */
+    align-items: center;    /* 垂直置中 */
+    padding-bottom: 10px;   /* 底部內距 */
+}
+
+nav a {
+    font-size: 18px;   
+    color: #000000;
+    text-decoration: none;  /* 移除底線 */
+}
+/* 導覽列Hover背景變藍 文字變白 框線變金 */
+.a:hover {
+    background-color: #002147;  /* 懸停底色藍 */
+    border-bottom: 3px solid #FFD700;   /* 懸停邊框金 */
+}
+
+.a:hover a {
+    color: white; 
+}
+
+.a:hover p {
+    color: white; 
+}
+
+.a nav a:hover {
+    font-size: 20px;    /* 懸停字放大 */
+    transition: 0.5s;   /* 變化過渡時 */
+    color: #FFD700; /* 選單變金色 */
+}
+
+
+
+main {
+    margin: 0px;
+}
+.img1 {
+    height: 200px;
+}
+.bimg {
+    padding: 0px;
+    display: block;
+    background-color: #fff;
+}
+.co {
+    width: 100%;
+    height: 677px;
+    display: flex;
+    margin-top: 0px;
+    align-items: center;    /* 垂直置中 */
+    justify-content: left;  /* 水平靠左 */
+    background-size: cover; /* 圖片撐滿 */
+}
+
+.ci {
+    width: 100%;
+    height: 670px; 
+    display: flex;
+    align-items: center;    /* 垂直置中 */
+    justify-content: left;  /* 水平靠左 */
+    background-size: cover; /* 圖片撐滿 */
+}
+
+/* 各頁背景圖 */
+.imgTOP {background-image: url('../assets/glowing-white-stock-market-chart-dark-background-chart-is-made-up-lines-bars-which-represent-prices-stocks-time_14117-213756.avif');}
+.imgNVIDIA {background-image: url('../assets/wp8749085.jpg');}
+.imgTESLA {background-image: url('../assets/04_Tesla-new-Model-Y-4K-wallpaper-download.jpg');}
+.imgINTEL {background-image: url('../assets/intel-processor-illuminated-circuitry-dyc82crf2sgxoy31.jpg');}
+.imgAMD {background-image: url('../assets/08f633fd-f269-445b-b1ca-6319a47f7ff6.jpg');}
+.imgMDA {background-image: url('../assets/d24f0068-844a-4e90-ad95-19aace99706a_nasa-Q-17.avif');}
+
+.text {
+    text-align: left;   /* 文字靠左對齊 */
+    color: #ffffff;             
+    padding-left: 20px; /* 左側內距留白 */
+    justify-content: flex-start;    /* 彈性佈局起點 */
+}
+
+.text a {
+    color: #ffffff;     
+    text-decoration: none;  /* 移除連結底線 */
+}
+
+.text h1 {
+    margin: 0;           
+    font-size: 48px;              
+    font-weight: bold;  /* 字體粗體 */
+    letter-spacing: 8px;    /* 字距加寬 */
+}
+
+.text h2 {
+    margin: 0;                   
+    font-size: 42px;             
+    font-weight: bold;  /* 字體粗體 */
+    letter-spacing: 8px;    /* 字距加寬 */
+}
+
+.text h3 {
+    margin-top: 0;  /* 移除頂距 */
+    font-weight: bold;  /* 字體粗體 */
+    letter-spacing: 2px;    /* 字距微調 */
+}
+
+.text p {
+    width: 300px;                   
+    font-size: 14px;            
+    margin-top: 10px;   /* 頂部間距 */
+    letter-spacing: 3px;    /* 字距加寬 */
+}
+
+.ci:hover {
+    transition: 0.4s;   /* 時間 */
+    filter: brightness(0.9);    /* 稍微變暗 */
+}
+.text a:hover {
+    transition: 0.1s;   /* 時間 */
+    filter: brightness(0.6);    /* 稍微變暗 */
+}
+
+
+.img5 {
+    width: 100%;
+    height: 670px;
+    display: flex;
+    padding: 10px;
+    align-items: center;    /* 置中 */
+    flex-direction: column; /* 讓i3和i2上下排列 */
+    background-color: #000000;
+}
+
+/* 每一排的容器 */
+.i3, .i2 {
+    gap: 40px;  /* 元件間距 */
+    width: 100%;        
+    display: flex;
+    justify-content: center;    /* 水平置中 */
+}
+
+.ci2 {
+    width: 250px;   /* 卡片寬度 */
+}
+
+.ci2 img {
+    width: 100%;    /* 圖片全寬 */
+    height: 260px;  /* 固定高度 */
+    border-radius: 20px;    /* 圖片圓角 */
+}
+
+.name {
+    padding: 15px;  /* 內距空間 */
+    text-align: center; /* 文字居中 */
+}
+
+.name span {
+    color: #ffffff; 
+    font-weight: bold;  /* 文字粗體 */
+}
+
+.name a {
+    text-decoration: none;  /* 移除底線 */
+}
+
+.name a:hover {
+    transition: 0.1s;   /* 動畫時間 */
+    filter: brightness(0.6);    /* 亮度調低 */
+}
+
+
+
+.aaa {
+    gap: 10px;  /* 元件間距 */
+    width: 100%;   
+    height: 670px;  /* 固定高度 */
+    padding: 40px;  
+    display: flex;  
+    align-items: center;    /* 垂直置中 */
+    box-sizing: border-box; /* 外盒 */
+    background-color: #000000;  
+    border-right: 3px solid #000000; /* 右側邊框 */
+}
+.my_table {
+    width: 100%;    /* 表格全寬 */
+    height: 400px;  /* 固定高度 400px */
+    overflow: hidden;   /* 隱藏溢出內容 */
+    text-align: center; /* 文字置中 */
+    border: solid 8px #ffffff;  /* 外框白色實線 8px */
+}
+
+/* 表頭欄位樣式 */
+.my_table thead th{
+    font-size: 22px;    
+    color: #000000;     
+    background-color: #dadada;  /* 灰色 */
+    border-bottom: 5px solid #000000; /* 下底線黑色 5px */
+}
+
+/* 第一欄樣式 */
+.my_table tbody th{
+    font-size: 18px;    
+    color: #000000; 
+    background-color: #e6e6e6;  /* 灰色 */
+    border-right: 3px solid #000000; /* 右框線黑色 3px */
+}
+
+/* 一般資料儲存格樣式 */
+.my_table tbody td{
+    font-size: 16px;    
+    color: #000000;     
+    background-color: #ffffff;  
+}
+
+
+.my_table:hover {
+    border-radius: 15px;    /* 懸停圓角化 */
+    border: 8px double #FFD700; /* 金色雙線框 */
+}
+
+.my_table:hover thead th {
+    color: #FFD700; /* 標題變金色 */
+    background-color: #002147;  /* 背景變深藍 */
+    border-bottom: 5px double #FFD700;  /* 金色雙底線 */
+}
+
+.my_table:hover tbody th {
+    color: #ffffff; /* 側欄變白色 */
+    background-color: #000000;  /* 背景變純黑 */
+    border-right: 3px double #FFD700;   /* 金色雙右框 */
+}
+
+.my_table:hover tbody td {
+    color: #000000; /* 內容保持黑 */
+    background-color: #ffffff;  /* 背景保持白 */
+}
+
+.video {
+    width: 100%;    /* 影片全寬度 */
+    height: 400px;  /* 影片初始高 */
+}
+
+.video:hover {
+    height: 500px;  /* 懸停時放大 */
+    border-radius: 15px;    /* 懸停圓角化 */
+}
+
+
+
+
+
+
+/* footer個人資訊欄 */
+.t {
+    width: 100%;    /* 寬度拉到滿 */ 
+    height: 20px;   /* 高度作為外框20px */
+    background-color: #000000;  /* 背景黑色 */
+    border-bottom:  8px dashed #ffffff; /* 下方加上虛線 */
+}
+.b {
+    width: 100%;    /* 寬度拉到滿 */ 
+    height: 20px;   /* 高度作為外框20px */
+    background-color: #000000;  /* 背景黑色 */
+    border-top:  8px dashed #ffffff;    /* 上方加上虛線 */
+}
+.l {
+    width: 20px;    /* 寬度作為外框20px */
+    height: 100%;   /* 高度拉到滿 */ 
+    background-color: #ffffff;  /* 背景白色 */
+    border-right:  8px solid #ffffff;   /* 右方加上虛線 */
+}
+.r {
+    width: 20px;    /* 寬度作為外框20px */
+    height: 100%;   /* 高度拉到滿 */ 
+    background-color: #ffffff;  /* 背景白色 */
+    border-left:  8px solid #ffffff;    /* 左方加上虛線 */
+}
+footer{
+    height: auto;   /* 高度彈性 */
+    display: flex;  
+    /* background-size: cover;  */
+}
+.border {
+    width: 100%;    /* 容器全寬 */
+    display: flex;  
+    align-items: center;    /* 垂直置中 */
+    border: 15px double #000000;    /* 黑色雙線框 */
+}
+
+
+
+
+.foot {
+    width: auto;    /* 寬度自適應 */
+    display: flex;  /* 彈性佈局 */
+    text-align: center; /* 內容居中 */
+}
+
+.foot h4 {
+    writing-mode: vertical-rl;  /* 直書排列 */
+}
+
+.foot ul {
+    padding: 0px;   /* 移除內距 */
+    text-align: left;   /* 文字靠左 */
+}
+
+.foot2 {
+    width: auto;    /* 寬度自適應 */
+}
+
+.foot2 i {
+    margin: 0px;    /* 移除邊距 */
+    font-size: 14px;   
+}
+
+.foot2 h5, .foot2 p {
+    margin: 0px 20px;   /* 左右邊距 */
+    align-items: center;    /* 垂直置中 */
+}
+
+.foot2 p {
+    font-size: 14px;   
+    font-weight: normal;    /* 文字粗細 */
+}
+
+.foot3 {
+    width: auto;    /* 寬度自適應 */
+}
+
+.foot3 i {
+    margin: 0px;    /* 移除邊距 */
+    font-size: 14px;   
+}
+
+.foot3 h5 {
+    margin: 0px;    /* 移除邊距 */
+    align-items: center;    /* 垂直置中 */
+}
